@@ -1,0 +1,8 @@
+Model,R2 (log),RMSE (log),Median error %,Within 10%,Within 20%,MAE (M EGP),Train R2 (log),Type
+Random Forest,0.8033,0.3672,19.4354,28.0809,51.078,4.3419,0.9711,Machine learning
+Gradient Boosting,0.8002,0.3702,20.2055,25.2861,49.5342,4.4424,0.8524,Machine learning
+Linear Regression,0.7724,0.3951,22.3816,24.1682,45.9143,4.8767,0.7728,Machine learning
+Ridge Regression,0.7723,0.3952,22.5084,24.0884,45.7812,4.8807,0.7726,Machine learning
+Decision Tree,0.7008,0.453,27.447,19.8563,37.6364,5.5026,0.7733,Machine learning
+Segment median x size,0.6287,0.5046,32.8375,15.1717,30.6894,6.1693,0.6328,Baseline
+Global median,-0.0036,0.8296,50.0,10.1943,20.5749,9.8268,-0.0029,Baseline

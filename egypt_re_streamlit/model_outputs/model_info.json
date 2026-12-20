@@ -1,0 +1,22 @@
+{
+  "best_model": "Gradient Boosting",
+  "cv_winner": "Random Forest",
+  "range_log_offsets": {
+    "low_10th_percentile": -0.47439676094675837,
+    "high_90th_percentile": 0.4414808518842978
+  },
+  "range_coverage_test": 0.8102209209475646,
+  "trained_on_rows": 18739,
+  "train_rows": 14982,
+  "test_rows": 3757,
+  "identical_home_groups": 16230,
+  "test_metrics": {
+    "R2 (log)": 0.8002,
+    "RMSE (log)": 0.3702,
+    "Median error %": 20.2055,
+    "Within 10%": 25.2861,
+    "Within 20%": 49.5342,
+    "MAE (M EGP)": 4.4424,
+    "Train R2 (log)": 0.8524
+  }
+}
